@@ -1,0 +1,7 @@
+# Binaries
+*.exe
+
+# IDE/editor and OS files
+.idea/
+.vscode/
+.DS_Store
